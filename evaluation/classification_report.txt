@@ -1,0 +1,97 @@
+===== Multinomial Naive Bayes =====
+                     precision    recall  f1-score   support
+
+            Cameras      0.789     0.845     0.816       142
+  Chargers & Cables      0.639     0.541     0.586        98
+             Gaming      0.705     0.886     0.785        35
+         Headphones      0.737     0.483     0.583        29
+            Laptops      0.893     0.823     0.856       395
+         Networking      0.632     0.900     0.742        40
+  Other Electronics      0.865     0.818     0.841       400
+             Phones      0.758     0.852     0.803       291
+  Power & Batteries      0.679     0.716     0.697        74
+Printers & Scanners      0.815     0.733     0.772        30
+         Smart Home      1.000     0.529     0.692        17
+           Speakers      0.641     0.911     0.752        45
+            Storage      0.717     0.767     0.742        43
+       TV & Display      0.670     0.625     0.647       104
+          Wearables      0.765     0.684     0.722        19
+
+           accuracy                          0.789      1762
+          macro avg      0.754     0.741     0.736      1762
+       weighted avg      0.795     0.789     0.788      1762
+
+
+===== Logistic Regression =====
+                     precision    recall  f1-score   support
+
+            Cameras      0.924     0.937     0.930       142
+  Chargers & Cables      0.778     0.786     0.782        98
+             Gaming      0.778     1.000     0.875        35
+         Headphones      0.722     0.897     0.800        29
+            Laptops      0.972     0.894     0.931       395
+         Networking      0.848     0.975     0.907        40
+  Other Electronics      0.939     0.960     0.949       400
+             Phones      0.942     0.893     0.917       291
+  Power & Batteries      0.818     0.851     0.834        74
+Printers & Scanners      0.903     0.933     0.918        30
+         Smart Home      1.000     0.941     0.970        17
+           Speakers      0.849     1.000     0.918        45
+            Storage      0.857     0.837     0.847        43
+       TV & Display      0.806     0.798     0.802       104
+          Wearables      0.864     1.000     0.927        19
+
+           accuracy                          0.906      1762
+          macro avg      0.867     0.913     0.887      1762
+       weighted avg      0.910     0.906     0.907      1762
+
+
+===== Linear SVM (calibrated) =====
+                     precision    recall  f1-score   support
+
+            Cameras      0.930     0.937     0.933       142
+  Chargers & Cables      0.820     0.745     0.781        98
+             Gaming      0.825     0.943     0.880        35
+         Headphones      0.788     0.897     0.839        29
+            Laptops      0.976     0.934     0.955       395
+         Networking      0.864     0.950     0.905        40
+  Other Electronics      0.895     0.963     0.928       400
+             Phones      0.944     0.921     0.932       291
+  Power & Batteries      0.785     0.838     0.810        74
+Printers & Scanners      0.923     0.800     0.857        30
+         Smart Home      1.000     0.941     0.970        17
+           Speakers      0.880     0.978     0.926        45
+            Storage      0.946     0.814     0.875        43
+       TV & Display      0.817     0.731     0.772       104
+          Wearables      0.850     0.895     0.872        19
+
+           accuracy                          0.907      1762
+          macro avg      0.883     0.886     0.882      1762
+       weighted avg      0.909     0.907     0.907      1762
+
+
+===== Decision Tree =====
+                     precision    recall  f1-score   support
+
+            Cameras      0.971     0.944     0.957       142
+  Chargers & Cables      0.757     0.796     0.776        98
+             Gaming      0.791     0.971     0.872        35
+         Headphones      0.700     0.724     0.712        29
+            Laptops      0.966     0.922     0.943       395
+         Networking      0.851     1.000     0.920        40
+  Other Electronics      0.932     0.965     0.948       400
+             Phones      0.929     0.893     0.911       291
+  Power & Batteries      0.850     0.919     0.883        74
+Printers & Scanners      0.929     0.867     0.897        30
+         Smart Home      0.857     0.706     0.774        17
+           Speakers      0.804     0.911     0.854        45
+            Storage      0.829     0.791     0.810        43
+       TV & Display      0.796     0.750     0.772       104
+          Wearables      0.833     0.789     0.811        19
+
+           accuracy                          0.903      1762
+          macro avg      0.853     0.863     0.856      1762
+       weighted avg      0.905     0.903     0.903      1762
+
+
+SELECTED MODEL: Logistic Regression
